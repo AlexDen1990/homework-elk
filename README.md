@@ -13,7 +13,7 @@
 
 Запрос GET /_cluster/health?pretty в Kibana
 
-![GET](https://github.com/SashkaSer/ELK/blob/main/img/Задание2.png)`
+![GET](https://github.com/AlexDen1990/homework_gitlab_yandex-cloud-ha-hw/blob/main/Screenshot_2.jpg)`
 
 
 
