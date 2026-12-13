@@ -31,4 +31,4 @@
 
 Отправка логов от filebeat где видно что они поступают с beat
 
-![beat](https://github.com/SashkaSer/ELK/blob/main/img/filebeatnginx.png)`
+![beat](https://github.com/AlexDen1990/homework_gitlab_yandex-cloud-ha-hw/blob/main/Screenshot_4.jpg)`
