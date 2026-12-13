@@ -25,5 +25,10 @@
 
 Конфигурация logstash
 
-![logstash](https://github.com/AlexDen1990/homework_gitlab_yandex-cloud-ha-hw/blob/main/logstash/pipeline/logstash.conf)
+![logstash](https://github.com/AlexDen1990/homework_gitlab_yandex-cloud-ha-hw/blob/main/Screenshot_3_3.jpg)`
 
+### Задание 4
+
+Отправка логов от filebeat где видно что они поступают с beat
+
+![beat](https://github.com/SashkaSer/ELK/blob/main/img/filebeatnginx.png)`
