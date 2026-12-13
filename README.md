@@ -5,7 +5,15 @@
 
 Запущенный Elastic
 
+![elastic](https://github.com/AlexDen1990/homework_gitlab_yandex-cloud-ha-hw/blob/main/Screenshot_1.jpg)`
 
+---
+
+### Задание 2
+
+Запрос GET /_cluster/health?pretty в Kibana
+
+![GET](https://github.com/SashkaSer/ELK/blob/main/img/Задание2.png)`
 
 
 
