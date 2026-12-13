@@ -21,7 +21,9 @@
 
 Отправка access-логов Nginx в Elasticsearch с помощью Logstash
 
-![nginx](https://github.com/SashkaSer/ELK/blob/main/img/logstashnginx.png)`
+![nginx](https://github.com/AlexDen1990/homework_gitlab_yandex-cloud-ha-hw/blob/main/Screenshot_3.jpg)`
 
+Конфигурация logstash
 
-https://github.com/AlexDen1990/homework_gitlab_yandex-cloud-ha-hw/blob/main/logstash/pipeline/logstash.conf
+![logstash](https://github.com/AlexDen1990/homework_gitlab_yandex-cloud-ha-hw/blob/main/logstash/pipeline/logstash.conf)
+
